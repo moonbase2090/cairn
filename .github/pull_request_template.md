@@ -1,9 +1,7 @@
-Classification: leaf / trunk
+## Change
 
-## Summary
+<!-- What changes for the user or maintainer? -->
 
-<!-- Describe the change and why it is needed. -->
+## Check
 
-## Proof
-
-Provide test output, a CI run link, a screenshot, or a recording.
+<!-- Link a run or give one observed result. For sensitive changes include the risk and recovery plan. -->
